@@ -163,3 +163,5 @@ Notes:
 - Document schema changes and update this README.
 - Keep server keys out of commits.
 
+## License
+MIT, see [LICENSE](LICENSE).
